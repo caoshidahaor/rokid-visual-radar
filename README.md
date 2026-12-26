@@ -4,6 +4,14 @@
 
 > 状态：真机实验项目。测距依赖先验参数与场景假设，不是激光雷达，不能用于安全关键或生命攸关场景。
 
+## 界面截图
+
+| 运行中的雷达 HUD | HUD 功能示意：融合测距与俯仰补偿 |
+|---|---|
+| ![真机 HUD：扇形雷达、目标点、滚动日志与运行监控](docs/screenshots/radar-runtime.jpg) | ![HUD 功能示意：扇形雷达、目标点、地平线与俯仰信息](docs/screenshots/radar-fusion-demo.png) |
+
+左图是项目内保存的运行 HUD 帧（480×380）：显示检测/录制状态、目标点、距离刻度、滚动日志与运行监控。右图是项目内演示脚本生成的 1920×1080 功能示意，用来说明融合测距与 IMU 俯仰补偿，不代表当前版本的实际渲染效果。
+
 ## 功能
 
 - Camera2 取景 + TensorFlow Lite EfficientDet-Lite INT8 目标检测（GPU delegate，CPU 作为回退路径）。
